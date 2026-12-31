@@ -21,7 +21,7 @@ Toggle any category to make a Custom mix. You can also reroll the chaos or disab
 Needs Balatro 1.0.1o, [Lovely](https://github.com/ethangreen-dev/lovely-injector) and [Steamodded](https://github.com/Steamodded/smods) 26.829.0 or newer. Cryptid and Amulet are not required.
 
 1. Back up your save, or use a spare profile.
-2. Download this repo (**Code > Download ZIP**).
+2. Download the files from the PC folder.
 3. Copy `Mismatch.json`, `config.lua` and `main.lua` into `%AppData%\Balatro\Mods\Mismatch`.
 4. Restart the game, then open **Mods > Mismatch > Config**.
 
@@ -30,9 +30,10 @@ Needs Balatro 1.0.1o, [Lovely](https://github.com/ethangreen-dev/lovely-injector
 Textures, sounds, music, card values, text and more. Hold Select + Y to change profile, or Select + X to reroll. Tested on the RG35XX Pro (Knulli).
 Should work on most handhelds. Feel free to let me know if it works on your setup.
 1. Run the normal PortMaster Balatro once, then quit.
-2. Copy the game file from `roms/ports/balatro` to your computer and keep a spare.
-3. Put it in the `lite` folder and run `python install.py Balatro`.
-4. Copy it back to the handheld.
+2. Download the files from the Lite folder.
+3. Copy the game file from `roms/ports/balatro` to your computer and keep a spare.
+4. Put it in the `lite` folder and run `python install.py Balatro`.
+5. Copy it back to the handheld.
 
 Undo with `python install.py Balatro --remove`, then copy the file back.
 
