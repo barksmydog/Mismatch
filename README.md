@@ -27,8 +27,8 @@ Needs Balatro 1.0.1o, [Lovely](https://github.com/ethangreen-dev/lovely-injector
 
 ## Handheld (PortMaster, experimental)
 
-Sounds and card ranks only, aimed first at the RG35XX Pro on Knulli. Needs Python on a computer.
-
+Textures, sounds, music, card values, text and more. Hold Select + Y to change profile, or Select + X to reroll. Tested on the RG35XX Pro (Knulli).
+Should work on most handhelds. Feel free to let me know if it works on your setup.
 1. Run the normal PortMaster Balatro once, then quit.
 2. Copy the game file from `roms/ports/balatro` to your computer and keep a spare.
 3. Put it in the `lite` folder and run `python install.py Balatro`.
@@ -53,9 +53,6 @@ MIT for the mod's code. Balatro belongs to its creators; this unofficial mod inc
 <img width="1919" height="1078" alt="Screenshot 2026-12-31 145221" src="https://github.com/user-attachments/assets/9c4f790b-ee52-4885-9668-dbfe491dc2e5" />
 <img width="1919" height="1079" alt="Screenshot 2026-12-31 143508" src="https://github.com/user-attachments/assets/a29246ad-c9ad-43df-b810-5da09dcba9c3" />
 <img width="1919" height="1079" alt="Screenshot 2026-12-31 145128" src="https://github.com/user-attachments/assets/bbd3567b-248a-48e8-91f1-ab438576e02f" />
-
-
-
 
 
 ## AI disclosure
